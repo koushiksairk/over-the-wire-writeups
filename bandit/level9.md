@@ -1,4 +1,4 @@
-# Bandit Level 0 → Level 1
+# Bandit Level 9 → Level 10
 
 **Goal:**
 
